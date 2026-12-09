@@ -5,6 +5,7 @@
 *.sim/
 *.gen/
 .Xil/
+*.runs/
 
 *.xpr
 *.jou
