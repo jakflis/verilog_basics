@@ -5,7 +5,7 @@ module accumulation_test();
     reg clk = 1'b0;
     reg rst = 1'b1;
     reg ce = 1'b1;
-    reg signed [12:0] A=13'sd0;
+    reg signed [12:0] A = 13'sd0;
     wire signed [20:0] Y;
     
     accumulation dut(
